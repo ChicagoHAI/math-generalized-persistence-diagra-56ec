@@ -1,0 +1,23 @@
+\section{Preliminaries}
+
+\subsection{Classical Persistence Diagrams}
+
+\begin{definition}[Persistence Diagram]
+A persistence diagram $D$ is a multiset of points in $\R^2$ above the diagonal, where each point $(b,d)$ represents a topological feature that appears at time $b$ (birth) and disappears at time $d$ (death).
+\end{definition}
+
+\subsection{Dynamical Systems Background}
+
+\begin{definition}[Continuous Dynamical System]
+A continuous dynamical system on a manifold $M$ is a smooth function $\phi: \R \times M \to M$ satisfying:
+\begin{enumerate}
+\item $\phi(0,x) = x$ for all $x \in M$
+\item $\phi(t,\phi(s,x)) = \phi(t+s,x)$ for all $t,s \in \R$ and $x \in M$
+\end{enumerate}
+\end{definition}
+
+\begin{definition}[Lyapunov Exponent]
+For a dynamical system $\phi$, the Lyapunov exponent at point $x$ in direction $v$ is:
+\[\Lyap(x,v) = \lim_{t \to \infty} \frac{1}{t} \log \left(\frac{\|D\phi_t(x)v\|}{\|v\|}\right)\]
+when this limit exists.
+\end{definition}

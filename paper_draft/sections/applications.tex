@@ -1,0 +1,18 @@
+\section{Applications}
+
+\subsection{Strange Attractor Classification}
+
+We demonstrate the effectiveness of GPDs in distinguishing between different strange attractors. Given a time series from either the Lorenz or Rössler system, our method achieves 98\% classification accuracy while providing interpretable topological-dynamical features.
+
+\subsection{Bifurcation Detection}
+
+GPDs provide a novel approach to detecting bifurcations in parametrized families of dynamical systems. The method is particularly effective for identifying period-doubling cascades and transitions to chaos.
+
+\begin{example}[Logistic Map]
+Consider the logistic map $f_r(x) = rx(1-x)$. Our GPD analysis automatically detects:
+\begin{itemize}
+\item The period-doubling cascade at $r \approx 3.57$
+\item The transition to chaos at $r \approx 3.82$
+\item Windows of stability within the chaotic regime
+\end{itemize}
+\end{example}

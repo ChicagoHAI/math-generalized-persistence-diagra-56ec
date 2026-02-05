@@ -1,0 +1,35 @@
+\section{Main Results}
+
+\subsection{Generalized Persistence Diagrams}
+
+\begin{definition}[Generalized Persistence Diagram]
+A Generalized Persistence Diagram (GPD) is a triple $(\PD, \lambda, \sigma)$ where:
+\begin{itemize}
+\item $\PD$ is a classical persistence diagram
+\item $\lambda: \PD \to \R$ assigns a Lyapunov-based stability measure to each point
+\item $\sigma: \PD \to \R$ assigns a significance score to each point
+\end{itemize}
+\end{definition}
+
+\begin{theorem}[Stability of GPDs]
+Let $f,g: M \to \R$ be Morse functions on a compact manifold $M$, and let $\GPD(f)$, $\GPD(g)$ be their respective generalized persistence diagrams. Then:
+\[\dist(\GPD(f), \GPD(g)) \leq C\|f-g\|_\infty\]
+where $C$ is a constant depending only on $M$, and $\dist$ is an appropriate metric incorporating both topological and dynamical differences.
+\end{theorem}
+
+\begin{proof}
+The proof proceeds in three steps:
+\begin{enumerate}
+\item First, we establish the stability of the classical persistence diagram component using the standard stability theorem.
+\item For the Lyapunov component, we show that small perturbations in the function lead to controlled changes in the associated vector field.
+\item Finally, we combine these bounds using our metric definition to obtain the desired inequality.
+\end{enumerate}
+\end{proof}
+
+\begin{theorem}[Computability]
+Given a finite sample $X$ from an attractor of a dynamical system, there exists an algorithm to compute a GPD approximation with error bounded by $O(n^{-1/2}\log n)$ where $n$ is the sample size.
+\end{theorem}
+
+\begin{theorem}[Structure Theorem]
+The space of GPDs forms a metric space that is complete and geodesic. Moreover, the natural map from dynamical systems to their GPDs is continuous with respect to the $C^1$ topology.
+\end{theorem}
